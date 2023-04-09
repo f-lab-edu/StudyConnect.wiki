@@ -6,7 +6,7 @@
 
 ### Project Document
 - [Application-UI](https://github.com/f-lab-edu/StudyConnect/wiki/Application-UI)
-- Use Case
+- [Use-Case](https://github.com/f-lab-edu/StudyConnect/wiki/Use-Case)
 - 화면 설계
 - ERD
 
