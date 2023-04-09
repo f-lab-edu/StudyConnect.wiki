@@ -5,7 +5,7 @@
 이미지 or 텍스트
 
 ### Project Document
-- Application UI
+- [Application-UI](https://github.com/f-lab-edu/StudyConnect/wiki/Application-UI)
 - Use Case
 - 화면 설계
 - ERD
