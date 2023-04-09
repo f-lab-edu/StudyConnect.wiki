@@ -2,7 +2,7 @@
 소개
 
 ### Project Document
-- 사용 기술
+- [사용 기술](https://github.com/f-lab-edu/StudyConnect/wiki/%EC%82%AC%EC%9A%A9-%EA%B8%B0%EC%88%A0)
 - 개발 환경
 - [Application-UI](https://github.com/f-lab-edu/StudyConnect/wiki/Application-UI)
 - [Use-Case](https://github.com/f-lab-edu/StudyConnect/wiki/Use-Case)
