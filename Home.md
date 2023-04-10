@@ -9,5 +9,5 @@
 - [Use-Case](https://github.com/f-lab-edu/StudyConnect/wiki/Use-Case)
 - [ERD](https://github.com/f-lab-edu/StudyConnect/wiki/ERD)
 - [회의록](https://github.com/f-lab-edu/StudyConnect/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- 룰, 이슈 ... 
+- 주요 이슈, 룰..?
 
